@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
-      "server": "15.135.59.216",
-      "server_port": 443,
-      "password": "elysia-hy2-d2d1618c91fa",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 02 - xiaohe",
+      "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
       "server": "82.117.225.12",
       "server_port": 443,
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
@@ -28,6 +16,25 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇺 澳大利亚 (Australia) 02 - xiaohe",
+      "server": "109.123.227.30",
+      "server_port": 443,
+      "uuid": "a2fe6247-e0af-33e4-ffc8-32102454c573",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-e2vfrajc-workspace-obdg27.cloady.io",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/a1d5764573bf8925",
+        "headers": {
+          "Host": "xray-e2vfrajc-workspace-obdg27.cloady.io"
         }
       }
     },
