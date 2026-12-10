@@ -5,18 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 144.31.150.19
-  port: 443
+  server: 151.245.139.15
+  port: 2053
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
   tls: true
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
+  servername: d-fi3.mixerobxod.site
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-fi3.mixerobxod.site
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
   server: storage-finland.peregrine-sub.net
   port: 25353
@@ -30,16 +31,6 @@ proxies:
     short-id: 664b92f5168dd1b4
   servername: storage-finland.peregrine-sub.net
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: ser4.plasmoon.ir
-  port: 2070
-  udp: true
-  type: vless
-  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
-  tls: true
-  servername: tun2.plasmoon.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +38,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +45,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
 rules:
 - MATCH,PROXIES
