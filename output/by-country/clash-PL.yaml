@@ -5,34 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9099
+  server: 151.115.101.137
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
+  type: trojan
+  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
+  sni: static.24ip.me
+  skip-cert-verify: true
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 217.30.10.44
-  port: 9063
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
   server: 144.31.171.20
   port: 443
   udp: true
@@ -45,59 +25,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 45.194.66.177
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   flow: xtls-rprx-vision
   tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: 619d4dt.pl12.safetunn.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  tls: true
   reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-    short-id: 3931b14844ada3ca
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 195.206.235.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: pl3.nihaoschool.space
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: pl3.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
-  sni: static.24ip.me
-  skip-cert-verify: false
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,13 +46,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 - xiaohe
   - 🇵🇱 波兰 (Poland) 02 - xiaohe
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
-  - 🇵🇱 波兰 (Poland) 04 - xiaohe
-  - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,12 +54,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 - xiaohe
   - 🇵🇱 波兰 (Poland) 02 - xiaohe
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
-  - 🇵🇱 波兰 (Poland) 04 - xiaohe
-  - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 rules:
 - MATCH,PROXIES
