@@ -6,13 +6,13 @@
     {
       "type": "vless",
       "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe",
-      "server": "144.31.131.7",
+      "server": "144.31.131.14",
       "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "uuid": "2c503dae-01ce-138b-9cca-2bfd360d0e5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "by1.nfnpx.online",
+        "server_name": "by2.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
