@@ -5,50 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 83.141.93.103
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: c763540b-7d25-4490-b01a-47893514ff58
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  reality-opts:
-    public-key: Kd-CdSxYQm2p-0p_tF_lkXN07vafGfvg0OpbKEG9QUk
-    short-id: 9c644068d147f1ac
-  servername: assets.sosun4ik.top
-  client-fingerprint: firefox
+  servername: myrtle-sound.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc-matryoshka-rufi2
+    grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 80.66.79.158
+  server: api.14887277.xyz
   port: 443
   udp: true
   type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
   tls: true
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 188.130.139.13
-  port: 8506
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: api.14887277.xyz
+  port: 443
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: figuno.karzino-connected.com
+  servername: bioton-trade.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,7 +55,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,6 +63,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
