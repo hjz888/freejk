@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
-  server: leviko-hr8386.shopingggg.ir
+  server: 82.47.142.9
   port: 19999
   udp: true
   type: ss
