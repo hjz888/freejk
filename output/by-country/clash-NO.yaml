@@ -34,7 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 04 - xiaohe
-  server: 84.75.165.24
+  server: 84.75.165.6
   port: 11371
   udp: true
   type: vmess
@@ -45,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 05 - xiaohe
-  server: 84.75.165.6
+  server: 84.75.165.24
   port: 11371
   udp: true
   type: vmess

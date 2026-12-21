@@ -5,21 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇱 AL 01 - xiaohe",
-      "server": "3b4fabt.al1.safetunn.shop",
-      "server_port": 443,
-      "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "172.67.74.177",
+      "server_port": 8443,
+      "uuid": "75689fde-9424-4005-aece-5718bb202b8a",
       "tls": {
         "enabled": true,
-        "server_name": "3b4fabt.al1.safetunn.shop",
+        "server_name": "lfk45ky1.zibayeman.com",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg",
-          "short_id": "72fdcea12cbe1349"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "lfk45ky1.zibayeman.com"
         }
       }
     },
@@ -28,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
