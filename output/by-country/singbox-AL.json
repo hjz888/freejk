@@ -6,21 +6,20 @@
     {
       "type": "vless",
       "tag": "🇦🇱 AL 01 - xiaohe",
-      "server": "78.232.32.197",
+      "server": "3b4fabt.al1.safetunn.shop",
       "server_port": 443,
-      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
-      "flow": "xtls-rprx-vision",
+      "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
       "tls": {
         "enabled": true,
-        "server_name": "y0ag4t.qevdul.ir",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "3b4fabt.al1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg",
+          "short_id": "72fdcea12cbe1349"
         }
       }
     },
