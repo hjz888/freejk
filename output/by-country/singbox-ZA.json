@@ -4,28 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe",
-      "server": "187.55.160.9",
-      "server_port": 443,
-      "uuid": "25b55b5a-e100-4b46-a77d-7ce4af6fb721",
-      "tls": {
-        "enabled": true,
-        "server_name": "alder-fen.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "lqf494l6wg00q71y"
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe",
+      "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -33,7 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 03 - xiaohe",
+      "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
@@ -41,9 +21,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 04 - xiaohe",
-      "server": "217.217.207.17",
-      "server_port": 1270,
+      "tag": "🇿🇦 南非 (South Africa) 03 - xiaohe",
+      "server": "217.217.207.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -54,8 +34,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 05 - xiaohe",
-      "server": "217.217.207.8",
+      "tag": "🇿🇦 南非 (South Africa) 04 - xiaohe",
+      "server": "217.217.207.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -73,8 +53,7 @@
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
         "🇿🇦 南非 (South Africa) 02 - xiaohe",
         "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe",
-        "🇿🇦 南非 (South Africa) 05 - xiaohe"
+        "🇿🇦 南非 (South Africa) 04 - xiaohe"
       ]
     },
     {
@@ -84,8 +63,7 @@
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
         "🇿🇦 南非 (South Africa) 02 - xiaohe",
         "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe",
-        "🇿🇦 南非 (South Africa) 05 - xiaohe"
+        "🇿🇦 南非 (South Africa) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
