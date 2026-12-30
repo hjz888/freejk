@@ -32,7 +32,7 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   udp: true
   type: vless
