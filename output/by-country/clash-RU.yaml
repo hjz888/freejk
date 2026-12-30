@@ -32,30 +32,20 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 81.163.22.114
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  skip-cert-verify: false
-  client-fingerprint: ios
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 95.129.236.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.playremote.stream
+  servername: cdn.dobrotogether.fun
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.playremote.stream
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,7 +55,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,6 +64,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

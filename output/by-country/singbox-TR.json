@@ -17,17 +17,6 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "144.225.242.98",
-      "server_port": 38199,
-      "uuid": "bb8ace6a-a3ed-4f85-b507-147476c312e0",
-      "security": "auto",
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
       "server": "168.222.66.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -36,6 +25,17 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "server": "144.225.242.98",
+      "server_port": 38199,
+      "uuid": "bb8ace6a-a3ed-4f85-b507-147476c312e0",
+      "security": "auto",
+      "transport": {
+        "type": "grpc"
       }
     },
     {
