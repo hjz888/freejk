@@ -64,24 +64,26 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-      "server": "195.123.208.230",
+      "server": "31.58.46.233",
       "server_port": 443,
-      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
-      "flow": "xtls-rprx-vision",
+      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "lv.bloody-vpn.fun",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
-          "short_id": "0487227ce0c90d69"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve"
       }
     },
     {
